@@ -20,8 +20,7 @@ I am a dedicated **Software Engineering student** at the **University of Mosul**
 
 ---
 
-### 🌟 Experience & Activities
-* **Volunteer Work:** Participated in charity collections and distribution for low-income schools with **Borcelle Company**.
+### 🌟 Experience
 * **Languages:** Native **Arabic**, **Turkish** and Pre-Intermediate **English**.
 
 ---
